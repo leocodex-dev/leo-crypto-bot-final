@@ -1,0 +1,6 @@
+ccxt
+pandas
+numpy
+python-telegram-bot==20.7
+matplotlib
+openai
